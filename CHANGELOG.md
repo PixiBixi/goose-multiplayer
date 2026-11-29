@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.7.23](https://github.com/PixiBixi/goose-multiplayer/compare/8764f28d9a864ac4ff1317067fb678ce1eb6fd74..v0.7.23) - 2026-11-29
+#### Miscellaneous Chores
+- (**deps**) update traefik:v3.7 docker digest to 8301d6f (#33) - ([8764f28](https://github.com/PixiBixi/goose-multiplayer/commit/8764f28d9a864ac4ff1317067fb678ce1eb6fd74)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v0.7.22](https://github.com/PixiBixi/goose-multiplayer/compare/0ad788c8a805042d4999a3cf4651f44c64f835ac..v0.7.22) - 2026-11-29
 #### Miscellaneous Chores
 - (**deps**) update dependency typescript-eslint to v8.74.0 (#85) - ([0ad788c](https://github.com/PixiBixi/goose-multiplayer/commit/0ad788c8a805042d4999a3cf4651f44c64f835ac)) - renovate[bot], renovate[bot]

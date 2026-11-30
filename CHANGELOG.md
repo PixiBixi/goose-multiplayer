@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.7.25](https://github.com/PixiBixi/goose-multiplayer/compare/a138fc9ddce419728aaa22ca8b3589465128ef07..v0.7.25) - 2026-11-30
+#### Miscellaneous Chores
+- (**deps**) update traefik docker tag to v3.8 (#87) - ([a138fc9](https://github.com/PixiBixi/goose-multiplayer/commit/a138fc9ddce419728aaa22ca8b3589465128ef07)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v0.7.24](https://github.com/PixiBixi/goose-multiplayer/compare/d7fdba9b86b6d104add3810967e671cbc854d648..v0.7.24) - 2026-11-30
 #### Miscellaneous Chores
 - (**deps**) update zizmorcore/zizmor-action action to v0.9.2 (#86) - ([d7fdba9](https://github.com/PixiBixi/goose-multiplayer/commit/d7fdba9b86b6d104add3810967e671cbc854d648)) - renovate[bot], renovate[bot]

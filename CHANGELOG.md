@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.7.26](https://github.com/PixiBixi/goose-multiplayer/compare/1858771129e946292675a91dc8548eba3c7a1ef1..v0.7.26) - 2026-12-01
+#### Miscellaneous Chores
+- (**deps**) lock file maintenance (#89) - ([1858771](https://github.com/PixiBixi/goose-multiplayer/commit/1858771129e946292675a91dc8548eba3c7a1ef1)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v0.7.25](https://github.com/PixiBixi/goose-multiplayer/compare/a138fc9ddce419728aaa22ca8b3589465128ef07..v0.7.25) - 2026-11-30
 #### Miscellaneous Chores
 - (**deps**) update traefik docker tag to v3.8 (#87) - ([a138fc9](https://github.com/PixiBixi/goose-multiplayer/commit/a138fc9ddce419728aaa22ca8b3589465128ef07)) - renovate[bot], renovate[bot]

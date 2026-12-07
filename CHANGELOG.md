@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.7.29](https://github.com/PixiBixi/goose-multiplayer/compare/561a779a0138eb7d1d3e173414a6bb19d49c4afb..v0.7.29) - 2026-12-07
+#### Miscellaneous Chores
+- (**deps**) lock file maintenance (#90) - ([561a779](https://github.com/PixiBixi/goose-multiplayer/commit/561a779a0138eb7d1d3e173414a6bb19d49c4afb)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v0.7.28](https://github.com/PixiBixi/goose-multiplayer/compare/6d3364826e70675d6d5780445d19c0fe352e014f..v0.7.28) - 2026-12-07
 #### Miscellaneous Chores
 - (**deps**) update dependency @playwright/test to v1.65.2 (#88) - ([6d33648](https://github.com/PixiBixi/goose-multiplayer/commit/6d3364826e70675d6d5780445d19c0fe352e014f)) - renovate[bot], renovate[bot]

@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.7.28](https://github.com/PixiBixi/goose-multiplayer/compare/6d3364826e70675d6d5780445d19c0fe352e014f..v0.7.28) - 2026-12-07
+#### Miscellaneous Chores
+- (**deps**) update dependency @playwright/test to v1.65.2 (#88) - ([6d33648](https://github.com/PixiBixi/goose-multiplayer/commit/6d3364826e70675d6d5780445d19c0fe352e014f)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v0.7.27](https://github.com/PixiBixi/goose-multiplayer/compare/d86cbc404f1c3c542a20fadec135eeca7dfea860..v0.7.27) - 2026-12-05
 #### Miscellaneous Chores
 - (**deps**) update dependency @testing-library/jest-dom to v8 (#82) - ([d86cbc4](https://github.com/PixiBixi/goose-multiplayer/commit/d86cbc404f1c3c542a20fadec135eeca7dfea860)) - renovate[bot], renovate[bot]

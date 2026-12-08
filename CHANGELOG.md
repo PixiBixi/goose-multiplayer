@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.7.30](https://github.com/PixiBixi/goose-multiplayer/compare/38928700a3f247aa988c24b1c4e9b8789547fd0e..v0.7.30) - 2026-12-08
+#### Miscellaneous Chores
+- (**deps**) update github-actions (#91) - ([3892870](https://github.com/PixiBixi/goose-multiplayer/commit/38928700a3f247aa988c24b1c4e9b8789547fd0e)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v0.7.29](https://github.com/PixiBixi/goose-multiplayer/compare/561a779a0138eb7d1d3e173414a6bb19d49c4afb..v0.7.29) - 2026-12-07
 #### Miscellaneous Chores
 - (**deps**) lock file maintenance (#90) - ([561a779](https://github.com/PixiBixi/goose-multiplayer/commit/561a779a0138eb7d1d3e173414a6bb19d49c4afb)) - renovate[bot], renovate[bot]

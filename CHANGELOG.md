@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.7.31](https://github.com/PixiBixi/goose-multiplayer/compare/add51f5e941fc885f389fece22947b1978062540..v0.7.31) - 2026-12-13
+#### Miscellaneous Chores
+- (**deps**) update dependency typescript-eslint to v8.75.0 (#93) - ([add51f5](https://github.com/PixiBixi/goose-multiplayer/commit/add51f5e941fc885f389fece22947b1978062540)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v0.7.30](https://github.com/PixiBixi/goose-multiplayer/compare/38928700a3f247aa988c24b1c4e9b8789547fd0e..v0.7.30) - 2026-12-08
 #### Miscellaneous Chores
 - (**deps**) update github-actions (#91) - ([3892870](https://github.com/PixiBixi/goose-multiplayer/commit/38928700a3f247aa988c24b1c4e9b8789547fd0e)) - renovate[bot], renovate[bot]

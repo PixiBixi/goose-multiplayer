@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.7.33](https://github.com/PixiBixi/goose-multiplayer/compare/d2e4d07e80fc938ee5f591f32741636a359f01a3..v0.7.33) - 2026-12-23
+#### Miscellaneous Chores
+- (**deps**) update node.js to 5f34ae8 (#98) - ([d2e4d07](https://github.com/PixiBixi/goose-multiplayer/commit/d2e4d07e80fc938ee5f591f32741636a359f01a3)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v0.7.32](https://github.com/PixiBixi/goose-multiplayer/compare/87a1396b74c5da5cd93fad25c0cb20a1e0defdc9..v0.7.32) - 2026-12-15
 #### Miscellaneous Chores
 - (**deps**) update node.js to 86e5f87 (#94) - ([87a1396](https://github.com/PixiBixi/goose-multiplayer/commit/87a1396b74c5da5cd93fad25c0cb20a1e0defdc9)) - renovate[bot], renovate[bot]

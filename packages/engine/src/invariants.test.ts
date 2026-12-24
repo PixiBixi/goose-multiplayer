@@ -1,4 +1,4 @@
-import fc from 'fast-check'
+import * as fc from 'fast-check'
 import { describe, expect, it } from 'vitest'
 import { BOARD_SIZE } from './board.js'
 import { DEFAULT_CONFIG, createGame } from './init.js'
@@ -30,8 +30,8 @@ function playOut(
 const die = fc.integer({ min: 1, max: 6 })
 
 describe('engine invariants', () => {
-  it('always terminates and stays on the board', () => {
-    fc.assert(
+  it('always terminates and stays on the board', async () => {
+    await fc.assert(
       fc.property(
         fc.integer({ min: 0, max: 62 }),
         die,
@@ -52,8 +52,8 @@ describe('engine invariants', () => {
     )
   })
 
-  it('ends the chain on the square the last step points at', () => {
-    fc.assert(
+  it('ends the chain on the square the last step points at', async () => {
+    await fc.assert(
       fc.property(fc.integer({ min: 0, max: 62 }), die, die, (from, a, b) => {
         const { state, steps } = applyRoll(gameAt([from, 0]), [a, b])
         const last = steps.filter((s) => 'to' in s).at(-1)
@@ -63,8 +63,8 @@ describe('engine invariants', () => {
     )
   })
 
-  it('rebounds at most once per turn', () => {
-    fc.assert(
+  it('rebounds at most once per turn', async () => {
+    await fc.assert(
       fc.property(fc.integer({ min: 0, max: 62 }), die, die, (from, a, b) => {
         const { steps } = applyRoll(gameAt([from, 0]), [a, b])
         expect(steps.filter((s) => s.kind === 'bounce').length).toBeLessThanOrEqual(1)
@@ -108,8 +108,8 @@ describe('engine invariants', () => {
     }
   })
 
-  it('never mutates the state it was given', () => {
-    fc.assert(
+  it('never mutates the state it was given', async () => {
+    await fc.assert(
       fc.property(fc.integer({ min: 0, max: 62 }), die, die, (from, a, b) => {
         const before = gameAt([from, 0])
         const snapshot = JSON.stringify(before)

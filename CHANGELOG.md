@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.7.34](https://github.com/PixiBixi/goose-multiplayer/compare/a24ef502540a25b037e92b350584b6e2ba2ada9c..v0.7.34) - 2026-12-24
+#### Miscellaneous Chores
+- (**deps**) update step-security/harden-runner action to v2.24.1 (#99) - ([a24ef50](https://github.com/PixiBixi/goose-multiplayer/commit/a24ef502540a25b037e92b350584b6e2ba2ada9c)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v0.7.33](https://github.com/PixiBixi/goose-multiplayer/compare/d2e4d07e80fc938ee5f591f32741636a359f01a3..v0.7.33) - 2026-12-23
 #### Miscellaneous Chores
 - (**deps**) update node.js to 5f34ae8 (#98) - ([d2e4d07](https://github.com/PixiBixi/goose-multiplayer/commit/d2e4d07e80fc938ee5f591f32741636a359f01a3)) - renovate[bot], renovate[bot]

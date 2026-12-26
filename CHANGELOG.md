@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.7.36](https://github.com/PixiBixi/goose-multiplayer/compare/b3eca6b322605d8a27b1b508cd8e7808a02e180b..v0.7.36) - 2026-12-26
+#### Miscellaneous Chores
+- (**deps**) update traefik:v3.8 docker digest to 1b619d8 (#92) - ([b3eca6b](https://github.com/PixiBixi/goose-multiplayer/commit/b3eca6b322605d8a27b1b508cd8e7808a02e180b)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v0.7.35](https://github.com/PixiBixi/goose-multiplayer/compare/60759b07d6742ed4c83771822a3ac3105adc3b1b..v0.7.35) - 2026-12-24
 #### Miscellaneous Chores
 - (**deps**) update dependency fast-check to v5 (#97) - ([60759b0](https://github.com/PixiBixi/goose-multiplayer/commit/60759b07d6742ed4c83771822a3ac3105adc3b1b)) - renovate[bot], renovate[bot], Jeremy Delgado
